@@ -858,7 +858,8 @@
         "r": "4.6.2",
         "url": "https://github.com/r-universe/r-multiverse/actions/runs/45796656888/job/140929780862"
       }
-    ]
+    ],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/45796656888"]
   },
   "rwasm": {
     "success": [true],
