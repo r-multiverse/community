@@ -216,7 +216,7 @@
   },
   "crew.cluster": {
     "success": [true],
-    "published": ["2026-10-30 17:13:01.611 UTC"],
+    "published": ["2026-11-29 13:57:13.536 UTC"],
     "version": ["0.4.0"],
     "remote_hash": ["355fedb93ab83745444cb2a5ec87457e0f230528"]
   },
@@ -564,21 +564,21 @@
   },
   "multiverse.internals": {
     "success": [false],
-    "published": ["2026-10-30 17:08:37.464 UTC"],
+    "published": ["2026-11-29 13:58:20.854 UTC"],
     "version": ["1.1.10"],
     "remote_hash": ["0b6af6eb06221df195c2735dedf83052360a1bc9"],
     "r_cmd_check": [
       {
         "check": "ERROR",
-        "config": "linux-release-x86_64",
-        "r": "4.6.1",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/41093808599/job/124195922134"
+        "config": "macos-release-arm64",
+        "r": "4.6.2",
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46269637928/job/141368478449"
       },
       {
         "check": "ERROR",
         "config": "windows-release-x86_64",
-        "r": "4.6.1",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/41093808599/job/124195921903"
+        "r": "4.6.2",
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46269637928/job/141368478425"
       }
     ]
   },
@@ -602,7 +602,7 @@
   },
   "nanonext": {
     "success": [true],
-    "published": ["2026-10-30 16:51:13.785 UTC"],
+    "published": ["2026-11-29 13:58:14.342 UTC"],
     "version": ["1.10.4"],
     "remote_hash": ["0f5af50da7818d0c7827dc23e04f22e41c4c30b6"]
   },
@@ -848,7 +848,7 @@
   },
   "Rvision": {
     "success": [false],
-    "published": ["2026-11-28 09:10:38.683 UTC"],
+    "published": ["2026-11-29 09:04:39.105 UTC"],
     "version": ["0.8.0"],
     "remote_hash": ["972627f8aac8a0eb95f8b166e316cb9b0ee5930c"],
     "r_cmd_check": [
@@ -856,10 +856,9 @@
         "check": "ERROR",
         "config": "source",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/45796656888/job/140929780862"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/45796656888/job/141291136387"
       }
-    ],
-    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/45796656888"]
+    ]
   },
   "rwasm": {
     "success": [true],
