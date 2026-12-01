@@ -994,10 +994,18 @@
     "remote_hash": ["2036992879e7b1a7357340372f943303429da2b8"]
   },
   "stanli": {
-    "success": [true],
-    "published": ["2026-11-25 18:54:21.115 UTC"],
-    "version": ["0.32.0"],
-    "remote_hash": ["058d63dc4af4fbe0f0670f8693b744626017ec80"]
+    "success": [false],
+    "published": ["2026-11-30 23:57:19.191 UTC"],
+    "version": ["0.33.0"],
+    "remote_hash": ["ac3e3815c2b89b3f3134e6e623b942b6d6e35212"],
+    "r_cmd_check": [
+      {
+        "check": "ERROR",
+        "config": "windows-release-arm64",
+        "r": "4.6.2",
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46538514531/job/142274470599"
+      }
+    ]
   },
   "stantargets": {
     "success": [false],
