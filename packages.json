@@ -326,6 +326,11 @@
     "branch": "*release"
   },
   {
+    "package": "parlayapiR",
+    "url": "https://github.com/JacobiusMakes/parlayapiR",
+    "branch": "*release"
+  },
+  {
     "package": "permittimelines",
     "url": "https://github.com/asafichaki/permittimelines",
     "branch": "*release"
