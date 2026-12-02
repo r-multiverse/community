@@ -210,7 +210,7 @@
   },
   "crew.aws.batch": {
     "success": [true],
-    "published": ["2026-11-16 21:09:17.033 UTC"],
+    "published": ["2026-12-01 21:01:45.969 UTC"],
     "version": ["0.1.0"],
     "remote_hash": ["a25665729eb1d63b2f77049de78e3754ffd4c062"]
   },
@@ -766,7 +766,7 @@
   },
   "rcheology": {
     "success": [true],
-    "published": ["2026-11-01 12:28:56.551 UTC"],
+    "published": ["2026-12-01 19:14:53.757 UTC"],
     "version": ["4.6.2.0"],
     "remote_hash": ["4bc3bd32536e1e6150fa43895dd6a0e38f443ba6"]
   },
@@ -995,15 +995,15 @@
   },
   "stanli": {
     "success": [false],
-    "published": ["2026-11-30 23:57:19.191 UTC"],
-    "version": ["0.33.0"],
-    "remote_hash": ["ac3e3815c2b89b3f3134e6e623b942b6d6e35212"],
+    "published": ["2026-12-01 18:37:42.897 UTC"],
+    "version": ["0.33.0.1"],
+    "remote_hash": ["5e3f33b49bea105f94bbe452e2289c1a71432535"],
     "r_cmd_check": [
       {
         "check": "ERROR",
         "config": "windows-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46538514531/job/142274470599"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46709465872/job/142870574862"
       }
     ]
   },
