@@ -392,6 +392,11 @@
     "branch": "*release"
   },
   {
+    "package": "retrogroup",
+    "url": "https://github.com/wlandau/retrogroup",
+    "branch": "*release"
+  },
+  {
     "package": "riem",
     "url": "https://github.com/ropensci/riem",
     "branch": "*release"
