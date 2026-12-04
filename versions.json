@@ -539,6 +539,13 @@
     "hash_highest": "1cca3609e36c6a02928ca0ab69ad941c6fd1e388"
   },
   {
+    "package": "retrogroup",
+    "version_current": "0.0.3",
+    "hash_current": "a8293bc69ec7cd0aad7d56e4ffd463bab9c2e9bc",
+    "version_highest": "0.0.3",
+    "hash_highest": "a8293bc69ec7cd0aad7d56e4ffd463bab9c2e9bc"
+  },
+  {
     "package": "riem",
     "version_current": "1.0.0",
     "hash_current": "5ad33e8c9bd7200d53fd1f24f1b807624fbf0a33",
@@ -666,10 +673,10 @@
   },
   {
     "package": "stanli",
-    "version_current": "0.33.0.1",
-    "hash_current": "5e3f33b49bea105f94bbe452e2289c1a71432535",
-    "version_highest": "0.33.0.1",
-    "hash_highest": "5e3f33b49bea105f94bbe452e2289c1a71432535"
+    "version_current": "0.34.0",
+    "hash_current": "7437f443d2513d8684595e7db17bf2f1ae374894",
+    "version_highest": "0.34.0",
+    "hash_highest": "7437f443d2513d8684595e7db17bf2f1ae374894"
   },
   {
     "package": "stantargets",

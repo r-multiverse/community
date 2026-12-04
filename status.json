@@ -782,6 +782,12 @@
     "version": ["0.0.12"],
     "remote_hash": ["1cca3609e36c6a02928ca0ab69ad941c6fd1e388"]
   },
+  "retrogroup": {
+    "success": [true],
+    "published": ["2026-12-04 09:28:21.490 UTC"],
+    "version": ["0.0.3"],
+    "remote_hash": ["a8293bc69ec7cd0aad7d56e4ffd463bab9c2e9bc"]
+  },
   "riem": {
     "success": [true],
     "published": ["2026-11-03 11:52:39.005 UTC"],
@@ -1007,15 +1013,15 @@
   },
   "stanli": {
     "success": [false],
-    "published": ["2026-12-01 18:37:42.897 UTC"],
-    "version": ["0.33.0.1"],
-    "remote_hash": ["5e3f33b49bea105f94bbe452e2289c1a71432535"],
+    "published": ["2026-12-04 16:32:07.263 UTC"],
+    "version": ["0.34.0"],
+    "remote_hash": ["7437f443d2513d8684595e7db17bf2f1ae374894"],
     "r_cmd_check": [
       {
         "check": "ERROR",
         "config": "windows-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46709465872/job/142870574862"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47372829446/job/145185628222"
       }
     ]
   },
