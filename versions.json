@@ -449,10 +449,10 @@
   },
   {
     "package": "parlayapiR",
-    "version_current": "0.1.4",
-    "hash_current": "2d0df79a444e7b148c9f5f08e992bc6a8397c886",
-    "version_highest": "0.1.4",
-    "hash_highest": "2d0df79a444e7b148c9f5f08e992bc6a8397c886"
+    "version_current": "0.1.8",
+    "hash_current": "bef3cfea66ebe758e8853bff9efac884fd305fe6",
+    "version_highest": "0.1.8",
+    "hash_highest": "bef3cfea66ebe758e8853bff9efac884fd305fe6"
   },
   {
     "package": "permittimelines",
@@ -533,10 +533,10 @@
   },
   {
     "package": "retroglyph",
-    "version_current": "0.0.9",
-    "hash_current": "aa3cf134c14dd7d9d7cd0c570881ed0c610904ff",
-    "version_highest": "0.0.9",
-    "hash_highest": "aa3cf134c14dd7d9d7cd0c570881ed0c610904ff"
+    "version_current": "0.0.12",
+    "hash_current": "1cca3609e36c6a02928ca0ab69ad941c6fd1e388",
+    "version_highest": "0.0.12",
+    "hash_highest": "1cca3609e36c6a02928ca0ab69ad941c6fd1e388"
   },
   {
     "package": "riem",

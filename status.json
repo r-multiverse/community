@@ -613,30 +613,10 @@
     "remote_hash": ["e36294db9b20ec964487b251fd76306c890d3891"]
   },
   "parlayapiR": {
-    "success": [false],
-    "published": ["2026-12-02 11:32:58.789 UTC"],
-    "version": ["0.1.4"],
-    "remote_hash": ["2d0df79a444e7b148c9f5f08e992bc6a8397c886"],
-    "r_cmd_check": [
-      {
-        "check": "WARNING",
-        "config": "linux-release-x86_64",
-        "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46871279913/job/143427725956"
-      },
-      {
-        "check": "WARNING",
-        "config": "macos-release-arm64",
-        "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46871279913/job/143427725888"
-      },
-      {
-        "check": "WARNING",
-        "config": "windows-release-x86_64",
-        "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46871279913/job/143427725851"
-      }
-    ]
+    "success": [true],
+    "published": ["2026-12-04 08:27:56.487 UTC"],
+    "version": ["0.1.8"],
+    "remote_hash": ["bef3cfea66ebe758e8853bff9efac884fd305fe6"]
   },
   "permittimelines": {
     "success": [true],
@@ -768,7 +748,7 @@
   },
   "prophet": {
     "success": [false],
-    "published": ["2026-11-04 08:30:53.220 UTC"],
+    "published": ["2026-12-04 03:32:51.065 UTC"],
     "version": ["1.2.2"],
     "remote_hash": ["f57c4e13a29d18f927f2516f04990a3540711694"],
     "versions": {
@@ -798,9 +778,9 @@
   },
   "retroglyph": {
     "success": [true],
-    "published": ["2026-11-17 09:53:05.088 UTC"],
-    "version": ["0.0.9"],
-    "remote_hash": ["aa3cf134c14dd7d9d7cd0c570881ed0c610904ff"]
+    "published": ["2026-12-03 23:44:39.546 UTC"],
+    "version": ["0.0.12"],
+    "remote_hash": ["1cca3609e36c6a02928ca0ab69ad941c6fd1e388"]
   },
   "riem": {
     "success": [true],
@@ -844,7 +824,7 @@
   },
   "RmlxStats": {
     "success": [false],
-    "published": ["2026-11-06 09:40:03.842 UTC"],
+    "published": ["2026-12-04 07:23:22.523 UTC"],
     "version": ["0.4.1"],
     "remote_hash": ["b853f90b6f3adca80c10b83de4f3badabfda3946"],
     "r_cmd_check": [
@@ -852,7 +832,13 @@
         "check": "ERROR",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/41861493761/job/127787436357"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47286288916/job/144887353438"
+      },
+      {
+        "check": "ERROR",
+        "config": "macos-release-arm64",
+        "r": "4.6.2",
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47286288916/job/144887353688"
       }
     ],
     "remotes": ["hughjonesd/Rmlx"],
