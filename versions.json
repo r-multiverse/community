@@ -106,10 +106,10 @@
   },
   {
     "package": "cidian",
-    "version_current": "0.1.0",
-    "hash_current": "97e2bd39dbb62fa2921b2cf56a1e7a4ff56f476a",
-    "version_highest": "0.1.0",
-    "hash_highest": "79d37afacaf229a9481aec0672bf4d2604ee443d"
+    "version_current": "0.2.0",
+    "hash_current": "6c41dcf57b618f9e19f40a86c367d67a48aac4c2",
+    "version_highest": "0.2.0",
+    "hash_highest": "6c41dcf57b618f9e19f40a86c367d67a48aac4c2"
   },
   {
     "package": "cli",
@@ -506,7 +506,7 @@
   {
     "package": "prophet",
     "version_current": "1.2.2",
-    "hash_current": "f57c4e13a29d18f927f2516f04990a3540711694",
+    "hash_current": "bc14ac2f7a14b70e4f3755b108acb5ccd6b2265e",
     "version_highest": "1.2.2",
     "hash_highest": "2cdb2cb98d756c06ecf1476e7f353ece13ed0149"
   },
@@ -610,10 +610,10 @@
   },
   {
     "package": "S7",
-    "version_current": "1.0.0",
-    "hash_current": "584d1a160acede153f1891a42268ad719387e9c9",
-    "version_highest": "1.0.0",
-    "hash_highest": "584d1a160acede153f1891a42268ad719387e9c9"
+    "version_current": "1.0.1",
+    "hash_current": "2cac6952d37d23dda185f4df511d4278f93d4161",
+    "version_highest": "1.0.1",
+    "hash_highest": "2cac6952d37d23dda185f4df511d4278f93d4161"
   },
   {
     "package": "santoku",

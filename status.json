@@ -147,16 +147,10 @@
     "remote_hash": ["34529f9aa4641e3dae7acc1e27281526e5b0907a"]
   },
   "cidian": {
-    "success": [false],
-    "published": ["2026-11-10 14:52:17.424 UTC"],
-    "version": ["0.1.0"],
-    "remote_hash": ["97e2bd39dbb62fa2921b2cf56a1e7a4ff56f476a"],
-    "versions": {
-      "version_current": ["0.1.0"],
-      "hash_current": ["97e2bd39dbb62fa2921b2cf56a1e7a4ff56f476a"],
-      "version_highest": ["0.1.0"],
-      "hash_highest": ["79d37afacaf229a9481aec0672bf4d2604ee443d"]
-    }
+    "success": [true],
+    "published": ["2026-12-05 18:00:23.227 UTC"],
+    "version": ["0.2.0"],
+    "remote_hash": ["6c41dcf57b618f9e19f40a86c367d67a48aac4c2"]
   },
   "cli": {
     "success": [true],
@@ -389,7 +383,7 @@
   },
   "ggtypst": {
     "success": [true],
-    "published": ["2026-11-30 16:21:30.780 UTC"],
+    "published": ["2026-12-05 16:57:19.278 UTC"],
     "version": ["0.2.1"],
     "remote_hash": ["5a68af6650b7d8d0d7db7a516b76f6456ef9cf1b"]
   },
@@ -626,7 +620,7 @@
   },
   "polars": {
     "success": [true],
-    "published": ["2026-11-20 17:15:08.094 UTC"],
+    "published": ["2026-12-05 16:39:37.446 UTC"],
     "version": ["2.1.0"],
     "remote_hash": ["8af96e2ecbb8567c67bb50b7677b81a45872e87a"]
   },
@@ -748,12 +742,12 @@
   },
   "prophet": {
     "success": [false],
-    "published": ["2026-12-04 03:32:51.065 UTC"],
+    "published": ["2026-12-05 12:57:54.914 UTC"],
     "version": ["1.2.2"],
-    "remote_hash": ["f57c4e13a29d18f927f2516f04990a3540711694"],
+    "remote_hash": ["bc14ac2f7a14b70e4f3755b108acb5ccd6b2265e"],
     "versions": {
       "version_current": ["1.2.2"],
-      "hash_current": ["f57c4e13a29d18f927f2516f04990a3540711694"],
+      "hash_current": ["bc14ac2f7a14b70e4f3755b108acb5ccd6b2265e"],
       "version_highest": ["1.2.2"],
       "hash_highest": ["2cdb2cb98d756c06ecf1476e7f353ece13ed0149"]
     }
@@ -830,7 +824,7 @@
   },
   "RmlxStats": {
     "success": [false],
-    "published": ["2026-12-04 07:23:22.523 UTC"],
+    "published": ["2026-12-05 09:36:00.805 UTC"],
     "version": ["0.4.1"],
     "remote_hash": ["b853f90b6f3adca80c10b83de4f3badabfda3946"],
     "r_cmd_check": [
@@ -838,13 +832,13 @@
         "check": "ERROR",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47286288916/job/144887353438"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47286288916/job/145625982167"
       },
       {
         "check": "ERROR",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47286288916/job/144887353688"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47286288916/job/145625982148"
       }
     ],
     "remotes": ["hughjonesd/Rmlx"],
@@ -886,9 +880,9 @@
   },
   "S7": {
     "success": [true],
-    "published": ["2026-11-20 16:51:52.700 UTC"],
-    "version": ["1.0.0"],
-    "remote_hash": ["584d1a160acede153f1891a42268ad719387e9c9"]
+    "published": ["2026-12-05 16:17:36.000 UTC"],
+    "version": ["1.0.1"],
+    "remote_hash": ["2cac6952d37d23dda185f4df511d4278f93d4161"]
   },
   "santoku": {
     "success": [true],
