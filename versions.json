@@ -337,10 +337,10 @@
   },
   {
     "package": "jiebaRS",
-    "version_current": "0.4.0",
-    "hash_current": "69438e644fa790d7069227f21fa96f1c0d286424",
-    "version_highest": "0.4.0",
-    "hash_highest": "69438e644fa790d7069227f21fa96f1c0d286424"
+    "version_current": "0.4.1",
+    "hash_current": "4430043b46a8f2f50ea7eef74a891718337d26e6",
+    "version_highest": "0.4.1",
+    "hash_highest": "4430043b46a8f2f50ea7eef74a891718337d26e6"
   },
   {
     "package": "kgp",

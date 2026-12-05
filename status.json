@@ -484,9 +484,9 @@
   },
   "jiebaRS": {
     "success": [true],
-    "published": ["2026-11-28 16:10:39.026 UTC"],
-    "version": ["0.4.0"],
-    "remote_hash": ["69438e644fa790d7069227f21fa96f1c0d286424"]
+    "published": ["2026-12-05 08:21:20.762 UTC"],
+    "version": ["0.4.1"],
+    "remote_hash": ["4430043b46a8f2f50ea7eef74a891718337d26e6"]
   },
   "kgp": {
     "success": [true],
