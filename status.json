@@ -663,8 +663,10 @@
     ]
   },
   "polarsreadstat": {
-    "success": [false],
-    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/47587229436"]
+    "success": [true],
+    "published": ["2026-12-06 00:41:24.726 UTC"],
+    "version": ["0.2.0"],
+    "remote_hash": ["1728e7cac7c0fa955f4ed42debd9b25b3b7cf0be"]
   },
   "posterior": {
     "success": [true],
