@@ -477,10 +477,10 @@
   },
   {
     "package": "polarsreadstat",
-    "version_current": "0.2.0",
-    "hash_current": "1728e7cac7c0fa955f4ed42debd9b25b3b7cf0be",
-    "version_highest": "0.2.0",
-    "hash_highest": "1728e7cac7c0fa955f4ed42debd9b25b3b7cf0be"
+    "version_current": "0.2.1",
+    "hash_current": "89a26656c02a1ef541c4fea7c29468c98e6c4273",
+    "version_highest": "0.2.1",
+    "hash_highest": "89a26656c02a1ef541c4fea7c29468c98e6c4273"
   },
   {
     "package": "posterior",
