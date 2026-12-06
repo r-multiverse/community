@@ -346,6 +346,11 @@
     "branch": "*release"
   },
   {
+    "package": "polarsreadstat",
+    "url": "https://github.com/Yousa-Mirage/r-polars-readstat",
+    "branch": "*release"
+  },
+  {
     "package": "posterior",
     "url": "https://github.com/stan-dev/posterior",
     "branch": "*release"
