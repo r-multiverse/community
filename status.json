@@ -662,6 +662,10 @@
       }
     ]
   },
+  "polarsreadstat": {
+    "success": [false],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/47587229436"]
+  },
   "posterior": {
     "success": [true],
     "published": ["2026-11-03 12:11:08.134 UTC"],
