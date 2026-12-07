@@ -216,7 +216,7 @@
   },
   "deeptime": {
     "success": [true],
-    "published": ["2026-11-07 10:20:09.487 UTC"],
+    "published": ["2026-12-07 12:46:52.407 UTC"],
     "version": ["2.4.0"],
     "remote_hash": ["e78aa6e25cda2dcaecd72a37a8e74ad979c8e058"]
   },
@@ -1013,15 +1013,15 @@
   },
   "stanli": {
     "success": [false],
-    "published": ["2026-12-04 16:32:07.263 UTC"],
-    "version": ["0.34.0"],
-    "remote_hash": ["7437f443d2513d8684595e7db17bf2f1ae374894"],
+    "published": ["2026-12-07 04:58:35.237 UTC"],
+    "version": ["0.35.0"],
+    "remote_hash": ["381708ab4894ba0325b4e202bd390d1dd2f266f9"],
     "r_cmd_check": [
       {
         "check": "ERROR",
         "config": "windows-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47372829446/job/145185628222"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/47750700434/job/146405746956"
       }
     ]
   },
