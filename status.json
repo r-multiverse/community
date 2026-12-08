@@ -447,7 +447,7 @@
   },
   "ichimoku": {
     "success": [true],
-    "published": ["2026-12-03 04:44:03.378 UTC"],
+    "published": ["2026-12-07 21:24:00.164 UTC"],
     "version": ["1.5.7"],
     "remote_hash": ["e96e5bd71301d74f628ffdffc2a06e5b180b2276"]
   },
@@ -472,7 +472,7 @@
   },
   "jagstargets": {
     "success": [true],
-    "published": ["2026-11-19 22:35:29.272 UTC"],
+    "published": ["2026-12-07 21:21:18.003 UTC"],
     "version": ["1.2.3"],
     "remote_hash": ["fef92d0d74f6e9832459ce4bee69396bca21fd3f"]
   },
@@ -947,9 +947,9 @@
   },
   "secretbase": {
     "success": [true],
-    "published": ["2026-11-30 00:58:08.575 UTC"],
-    "version": ["1.3.1"],
-    "remote_hash": ["3f12f270f6a670e1fba4984a59bff08e3c06bcd5"]
+    "published": ["2026-12-07 21:10:57.486 UTC"],
+    "version": ["1.4.0"],
+    "remote_hash": ["d52ccee2b0af0b1f9233a04681360e19c628fbe8"]
   },
   "sedonadb": {
     "success": [false],
@@ -1027,7 +1027,7 @@
   },
   "stantargets": {
     "success": [false],
-    "published": ["2026-11-20 03:01:14.594 UTC"],
+    "published": ["2026-12-07 21:24:18.619 UTC"],
     "version": ["0.1.3"],
     "remote_hash": ["1a1e0feedeae5437fe45f34d26b3d180576f3f18"],
     "remotes": ["hyunjimoon/SBC", "stan-dev/cmdstanr"]
@@ -1040,13 +1040,13 @@
   },
   "tarchetypes": {
     "success": [true],
-    "published": ["2026-11-19 22:41:44.760 UTC"],
+    "published": ["2026-12-07 21:21:04.624 UTC"],
     "version": ["0.14.2"],
     "remote_hash": ["b5a0a5d9ce507f4e22f93ee8c45722948d6e708a"]
   },
   "targets": {
     "success": [true],
-    "published": ["2026-11-19 22:25:33.394 UTC"],
+    "published": ["2026-12-07 21:30:02.628 UTC"],
     "version": ["1.12.1"],
     "remote_hash": ["6862e81e1e42b592f89d1103d2c76a0295ae5a1e"]
   },
