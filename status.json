@@ -377,9 +377,9 @@
   },
   "ggsurveillance": {
     "success": [true],
-    "published": ["2026-11-03 12:00:46.030 UTC"],
-    "version": ["0.5.2"],
-    "remote_hash": ["b1417c45d47dc19898f8b66f9911166c030b12c1"]
+    "published": ["2026-12-11 09:07:43.275 UTC"],
+    "version": ["0.5.3"],
+    "remote_hash": ["e437bce91e21cd91d74a268f7db025f2de75a661"]
   },
   "ggtypst": {
     "success": [true],
