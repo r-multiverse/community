@@ -353,7 +353,7 @@
   },
   "ggseg": {
     "success": [true],
-    "published": ["2026-11-11 12:33:38.171 UTC"],
+    "published": ["2026-12-11 21:02:32.635 UTC"],
     "version": ["2.2.1"],
     "remote_hash": ["39749d9b57f6e2d8ab7f30f4d10653ee61a4032f"]
   },
@@ -815,18 +815,10 @@
     "remote_hash": ["ce8a147b712c425fa4eb1d351e621d07ce6e423b"]
   },
   "Rmlx": {
-    "success": [false],
-    "published": ["2026-11-13 08:31:25.447 UTC"],
+    "success": [true],
+    "published": ["2026-12-11 23:34:55.844 UTC"],
     "version": ["0.4.0"],
-    "remote_hash": ["3cbc7a9ee26575c5ab7b716a19787e6a651d97fb"],
-    "r_cmd_check": [
-      {
-        "check": "WARNING",
-        "config": "macos-release-arm64",
-        "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/43027199069/job/131778237686"
-      }
-    ]
+    "remote_hash": ["3cbc7a9ee26575c5ab7b716a19787e6a651d97fb"]
   },
   "RmlxStats": {
     "success": [false],
@@ -847,10 +839,7 @@
         "url": "https://github.com/r-universe/r-multiverse/actions/runs/47286288916/job/146025215190"
       }
     ],
-    "remotes": ["hughjonesd/Rmlx"],
-    "dependencies": {
-      "Rmlx": []
-    }
+    "remotes": ["hughjonesd/Rmlx"]
   },
   "rredlist": {
     "success": [true],
