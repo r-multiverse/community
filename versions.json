@@ -463,10 +463,10 @@
   },
   {
     "package": "polars",
-    "version_current": "2.1.0",
-    "hash_current": "8af96e2ecbb8567c67bb50b7677b81a45872e87a",
-    "version_highest": "2.1.0",
-    "hash_highest": "8af96e2ecbb8567c67bb50b7677b81a45872e87a"
+    "version_current": "2.2.0",
+    "hash_current": "c125a3d2bc761be786aee1c7ddfd54a0561e21f1",
+    "version_highest": "2.2.0",
+    "hash_highest": "c125a3d2bc761be786aee1c7ddfd54a0561e21f1"
   },
   {
     "package": "polars0",

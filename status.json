@@ -620,9 +620,9 @@
   },
   "polars": {
     "success": [true],
-    "published": ["2026-12-05 16:39:37.446 UTC"],
-    "version": ["2.1.0"],
-    "remote_hash": ["8af96e2ecbb8567c67bb50b7677b81a45872e87a"]
+    "published": ["2026-12-13 10:27:26.401 UTC"],
+    "version": ["2.2.0"],
+    "remote_hash": ["c125a3d2bc761be786aee1c7ddfd54a0561e21f1"]
   },
   "polars0": {
     "success": [false],
@@ -664,7 +664,7 @@
   },
   "polarsreadstat": {
     "success": [true],
-    "published": ["2026-12-06 08:29:09.482 UTC"],
+    "published": ["2026-12-13 10:49:04.252 UTC"],
     "version": ["0.2.1"],
     "remote_hash": ["89a26656c02a1ef541c4fea7c29468c98e6c4273"]
   },
@@ -1053,7 +1053,7 @@
   },
   "tidypolars": {
     "success": [false],
-    "published": ["2026-12-08 14:51:33.013 UTC"],
+    "published": ["2026-12-13 10:39:52.686 UTC"],
     "version": ["0.20.0"],
     "remote_hash": ["3f6c137975b0da631885fdc670f2ac36dec1e381"],
     "r_cmd_check": [
@@ -1061,19 +1061,19 @@
         "check": "ERROR",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/48084138272/job/147543264473"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49098438308/job/151032134212"
       },
       {
         "check": "ERROR",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/48084138272/job/147543264141"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49098438308/job/151032134299"
       },
       {
         "check": "ERROR",
         "config": "windows-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/48084138272/job/147543264067"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49098438308/job/151032134325"
       }
     ],
     "remotes": ["etiennebacher/quickcheck@use-constructive"]
