@@ -484,10 +484,10 @@
   },
   {
     "package": "posterior",
-    "version_current": "1.7.1",
-    "hash_current": "540cc15f7f3a81913f2a02a0ac04700e0d352a20",
-    "version_highest": "1.7.1",
-    "hash_highest": "540cc15f7f3a81913f2a02a0ac04700e0d352a20"
+    "version_current": "1.8.1",
+    "hash_current": "1fd31c53732d3a42a28109a7d881af124c4b42d8",
+    "version_highest": "1.8.1",
+    "hash_highest": "1fd31c53732d3a42a28109a7d881af124c4b42d8"
   },
   {
     "package": "posteriordb",
@@ -505,10 +505,10 @@
   },
   {
     "package": "projpred",
-    "version_current": "3.0.0",
-    "hash_current": "b7a638e88c614f0416a70d676bcea2bb5946a638",
-    "version_highest": "3.0.0",
-    "hash_highest": "b7a638e88c614f0416a70d676bcea2bb5946a638"
+    "version_current": "3.1.0",
+    "hash_current": "b28af7c296233d99946571a54e80fa72ccf00854",
+    "version_highest": "3.1.0",
+    "hash_highest": "b28af7c296233d99946571a54e80fa72ccf00854"
   },
   {
     "package": "prophet",
@@ -680,10 +680,10 @@
   },
   {
     "package": "stanli",
-    "version_current": "0.35.0",
-    "hash_current": "381708ab4894ba0325b4e202bd390d1dd2f266f9",
-    "version_highest": "0.35.0",
-    "hash_highest": "381708ab4894ba0325b4e202bd390d1dd2f266f9"
+    "version_current": "0.36.0",
+    "hash_current": "b5d580999f0daaa718360023988120972c5bac8c",
+    "version_highest": "0.36.0",
+    "hash_highest": "b5d580999f0daaa718360023988120972c5bac8c"
   },
   {
     "package": "stantargets",
@@ -778,10 +778,10 @@
   },
   {
     "package": "vctrs",
-    "version_current": "0.7.3",
-    "hash_current": "d452a02c9f4752f3268431a3ac8aa221dbe4040f",
-    "version_highest": "0.7.3",
-    "hash_highest": "d452a02c9f4752f3268431a3ac8aa221dbe4040f"
+    "version_current": "0.7.4",
+    "hash_current": "49f1fb8d1a69218d3d7e7c8052c5c1a194f0e7d0",
+    "version_highest": "0.7.4",
+    "hash_highest": "49f1fb8d1a69218d3d7e7c8052c5c1a194f0e7d0"
   },
   {
     "package": "voucher",
