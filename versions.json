@@ -288,10 +288,10 @@
   },
   {
     "package": "httpgd",
-    "version_current": "2.1.4",
-    "hash_current": "087ebf5bbf46ddc52e107d6a8bb26381177d2e7f",
-    "version_highest": "2.1.4",
-    "hash_highest": "087ebf5bbf46ddc52e107d6a8bb26381177d2e7f"
+    "version_current": "3.0.0",
+    "hash_current": "94673bd445c772bd19b2ecfbd0becb2b21c1811c",
+    "version_highest": "3.0.0",
+    "hash_highest": "94673bd445c772bd19b2ecfbd0becb2b21c1811c"
   },
   {
     "package": "huxtable",
