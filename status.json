@@ -19,7 +19,7 @@
   },
   "arrow": {
     "success": [false],
-    "published": ["2026-12-14 16:42:18.684 UTC"],
+    "published": ["2026-12-15 20:49:32.831 UTC"],
     "version": ["26.0.1"],
     "remote_hash": ["9e5d6978e9acf372cc989aaaf94e863fe8582c90"],
     "r_cmd_check": [
@@ -27,7 +27,7 @@
         "check": "WARNING",
         "config": "macos-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49321095753/job/151774461805"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49321095753/job/152892361986"
       }
     ]
   },
@@ -578,7 +578,7 @@
   },
   "mypaintr": {
     "success": [true],
-    "published": ["2026-12-14 17:46:31.147 UTC"],
+    "published": ["2026-12-15 20:44:39.697 UTC"],
     "version": ["0.1.0"],
     "remote_hash": ["2c3a19834f6c8792b76ca0c5c3bcfb75deb822f9"]
   },
@@ -740,7 +740,7 @@
   },
   "prqlr": {
     "success": [true],
-    "published": ["2026-11-15 07:27:37.338 UTC"],
+    "published": ["2026-12-15 21:01:41.121 UTC"],
     "version": ["0.10.2"],
     "remote_hash": ["d9f266e33c8c5833e8224c6436a18e95fb811654"]
   },
@@ -982,9 +982,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2026-12-14 13:38:52.015 UTC"],
-    "version": ["0.36.0"],
-    "remote_hash": ["b5d580999f0daaa718360023988120972c5bac8c"]
+    "published": ["2026-12-16 02:12:28.328 UTC"],
+    "version": ["0.37.0"],
+    "remote_hash": ["f56b37071d8b3c796ff728809721f179eb8797ab"]
   },
   "stantargets": {
     "success": [false],
