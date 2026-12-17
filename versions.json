@@ -428,10 +428,10 @@
   },
   {
     "package": "nanoarrow",
-    "version_current": "0.9.0",
-    "hash_current": "9fad80292360d0f3978264c11ba865ccc94020d8",
-    "version_highest": "0.9.0",
-    "hash_highest": "9fad80292360d0f3978264c11ba865ccc94020d8"
+    "version_current": "0.10.0",
+    "hash_current": "cccc888f60cb834a820e37b8d2371c089c889f5b",
+    "version_highest": "0.10.0",
+    "hash_highest": "cccc888f60cb834a820e37b8d2371c089c889f5b"
   },
   {
     "package": "nanonext",
