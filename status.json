@@ -1,21 +1,15 @@
 {
   "adbcdrivermanager": {
-    "success": [false],
+    "success": [true],
     "published": ["2026-12-16 20:07:57.280 UTC"],
     "version": ["0.25.0"],
-    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"],
-    "dependencies": {
-      "nanoarrow": []
-    }
+    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"]
   },
   "adbcflightsql": {
-    "success": [false],
+    "success": [true],
     "published": ["2026-11-30 01:10:01.338 UTC"],
     "version": ["0.25.0"],
-    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"],
-    "dependencies": {
-      "nanoarrow": ["adbcdrivermanager"]
-    }
+    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"]
   },
   "ahocorasick": {
     "success": [true],
@@ -297,7 +291,6 @@
     "remote_hash": ["9c305a06f6bd68f6f0d3565cb8971bcedb04a579"],
     "cran": ["0.4.4"],
     "dependencies": {
-      "nanoarrow": [],
       "wk": []
     }
   },
@@ -420,10 +413,7 @@
         "r": "4.6.2",
         "url": "https://github.com/r-universe/r-multiverse/actions/runs/49890256972/job/154963546889"
       }
-    ],
-    "dependencies": {
-      "nanoarrow": []
-    }
+    ]
   },
   "healthyr": {
     "success": [false],
@@ -593,11 +583,10 @@
     "remote_hash": ["2c3a19834f6c8792b76ca0c5c3bcfb75deb822f9"]
   },
   "nanoarrow": {
-    "success": [false],
+    "success": [true],
     "published": ["2026-12-18 13:05:05.463 UTC"],
     "version": ["0.10.0"],
-    "remote_hash": ["cccc888f60cb834a820e37b8d2371c089c889f5b"],
-    "synchronization": ["recent"]
+    "remote_hash": ["cccc888f60cb834a820e37b8d2371c089c889f5b"]
   },
   "nanonext": {
     "success": [true],
@@ -668,13 +657,10 @@
     ]
   },
   "polarsreadstat": {
-    "success": [false],
+    "success": [true],
     "published": ["2026-12-16 20:20:48.615 UTC"],
     "version": ["0.2.1"],
-    "remote_hash": ["89a26656c02a1ef541c4fea7c29468c98e6c4273"],
-    "dependencies": {
-      "nanoarrow": []
-    }
+    "remote_hash": ["89a26656c02a1ef541c4fea7c29468c98e6c4273"]
   },
   "posterior": {
     "success": [true],
@@ -924,7 +910,6 @@
     "remote_hash": ["751453f04cd6e09842adf3073b2b3dac7d1777bc"],
     "dependencies": {
       "geoarrow": ["sedonadb"],
-      "nanoarrow": ["sedonadb"],
       "sedonadb": [],
       "wk": ["sedonadb"]
     }
@@ -980,7 +965,6 @@
     ],
     "dependencies": {
       "geoarrow": [],
-      "nanoarrow": ["geoarrow"],
       "wk": ["geoarrow"]
     }
   },
@@ -998,9 +982,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2026-12-16 02:12:28.328 UTC"],
-    "version": ["0.37.0"],
-    "remote_hash": ["f56b37071d8b3c796ff728809721f179eb8797ab"]
+    "published": ["2026-12-18 15:59:09.375 UTC"],
+    "version": ["0.38.0"],
+    "remote_hash": ["ffb6ee3a99dfa658b7e11c6fe7decac98d9fd1b3"]
   },
   "stantargets": {
     "success": [false],
