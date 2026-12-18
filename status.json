@@ -1,15 +1,21 @@
 {
   "adbcdrivermanager": {
-    "success": [true],
+    "success": [false],
     "published": ["2026-12-16 20:07:57.280 UTC"],
     "version": ["0.25.0"],
-    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"]
+    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"],
+    "dependencies": {
+      "nanoarrow": []
+    }
   },
   "adbcflightsql": {
-    "success": [true],
+    "success": [false],
     "published": ["2026-11-30 01:10:01.338 UTC"],
     "version": ["0.25.0"],
-    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"]
+    "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"],
+    "dependencies": {
+      "nanoarrow": ["adbcdrivermanager"]
+    }
   },
   "ahocorasick": {
     "success": [true],
@@ -162,7 +168,7 @@
   },
   "cli": {
     "success": [true],
-    "published": ["2026-11-18 13:00:39.796 UTC"],
+    "published": ["2026-12-18 10:33:26.946 UTC"],
     "version": ["3.6.6"],
     "remote_hash": ["928dad1c230a1da745bfdcc9b59726081a3a5b6e"]
   },
@@ -291,6 +297,7 @@
     "remote_hash": ["9c305a06f6bd68f6f0d3565cb8971bcedb04a579"],
     "cran": ["0.4.4"],
     "dependencies": {
+      "nanoarrow": [],
       "wk": []
     }
   },
@@ -397,7 +404,7 @@
   },
   "glaredb": {
     "success": [false],
-    "published": ["2026-12-17 07:48:20.311 UTC"],
+    "published": ["2026-12-18 07:09:18.571 UTC"],
     "version": ["0.0.5"],
     "remote_hash": ["ff810e8c5a1b7050d84b375b9ef33210102213f0"],
     "r_cmd_check": [
@@ -405,15 +412,18 @@
         "check": "WARNING",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49890256972/job/154130385702"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49890256972/job/154963546606"
       },
       {
         "check": "WARNING",
         "config": "macos-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49890256972/job/154130385896"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/49890256972/job/154963546889"
       }
-    ]
+    ],
+    "dependencies": {
+      "nanoarrow": []
+    }
   },
   "healthyr": {
     "success": [false],
@@ -583,10 +593,11 @@
     "remote_hash": ["2c3a19834f6c8792b76ca0c5c3bcfb75deb822f9"]
   },
   "nanoarrow": {
-    "success": [true],
-    "published": ["2026-12-16 19:53:38.753 UTC"],
+    "success": [false],
+    "published": ["2026-12-18 13:05:05.463 UTC"],
     "version": ["0.10.0"],
-    "remote_hash": ["cccc888f60cb834a820e37b8d2371c089c889f5b"]
+    "remote_hash": ["cccc888f60cb834a820e37b8d2371c089c889f5b"],
+    "synchronization": ["recent"]
   },
   "nanonext": {
     "success": [true],
@@ -657,10 +668,13 @@
     ]
   },
   "polarsreadstat": {
-    "success": [true],
+    "success": [false],
     "published": ["2026-12-16 20:20:48.615 UTC"],
     "version": ["0.2.1"],
-    "remote_hash": ["89a26656c02a1ef541c4fea7c29468c98e6c4273"]
+    "remote_hash": ["89a26656c02a1ef541c4fea7c29468c98e6c4273"],
+    "dependencies": {
+      "nanoarrow": []
+    }
   },
   "posterior": {
     "success": [true],
@@ -910,6 +924,7 @@
     "remote_hash": ["751453f04cd6e09842adf3073b2b3dac7d1777bc"],
     "dependencies": {
       "geoarrow": ["sedonadb"],
+      "nanoarrow": ["sedonadb"],
       "sedonadb": [],
       "wk": ["sedonadb"]
     }
@@ -965,6 +980,7 @@
     ],
     "dependencies": {
       "geoarrow": [],
+      "nanoarrow": ["geoarrow"],
       "wk": ["geoarrow"]
     }
   },
