@@ -358,10 +358,10 @@
   },
   {
     "package": "litedown",
-    "version_current": "1.0",
-    "hash_current": "a214cd5ac21cb47ed9debfe16fd5393bdb16172f",
-    "version_highest": "1.0",
-    "hash_highest": "a214cd5ac21cb47ed9debfe16fd5393bdb16172f"
+    "version_current": "1.1",
+    "hash_current": "dc73d9dca22fd553bae80f0eeeb688b00be51531",
+    "version_highest": "1.1",
+    "hash_highest": "dc73d9dca22fd553bae80f0eeeb688b00be51531"
   },
   {
     "package": "loneliness",
@@ -680,10 +680,10 @@
   },
   {
     "package": "stanli",
-    "version_current": "0.38.0",
-    "hash_current": "ffb6ee3a99dfa658b7e11c6fe7decac98d9fd1b3",
-    "version_highest": "0.38.0",
-    "hash_highest": "ffb6ee3a99dfa658b7e11c6fe7decac98d9fd1b3"
+    "version_current": "0.39.0",
+    "hash_current": "39c52592fc0a196be761204ea49d2e6fa9e31f6d",
+    "version_highest": "0.39.0",
+    "hash_highest": "39c52592fc0a196be761204ea49d2e6fa9e31f6d"
   },
   {
     "package": "stantargets",

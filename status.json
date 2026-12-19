@@ -504,9 +504,9 @@
   },
   "litedown": {
     "success": [true],
-    "published": ["2026-12-03 04:29:14.155 UTC"],
-    "version": ["1.0"],
-    "remote_hash": ["a214cd5ac21cb47ed9debfe16fd5393bdb16172f"]
+    "published": ["2026-12-19 02:31:50.681 UTC"],
+    "version": ["1.1"],
+    "remote_hash": ["dc73d9dca22fd553bae80f0eeeb688b00be51531"]
   },
   "loneliness": {
     "success": [false],
@@ -982,9 +982,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2026-12-18 15:59:09.375 UTC"],
-    "version": ["0.38.0"],
-    "remote_hash": ["ffb6ee3a99dfa658b7e11c6fe7decac98d9fd1b3"]
+    "published": ["2026-12-19 04:22:38.312 UTC"],
+    "version": ["0.39.0"],
+    "remote_hash": ["39c52592fc0a196be761204ea49d2e6fa9e31f6d"]
   },
   "stantargets": {
     "success": [false],
