@@ -449,7 +449,7 @@
   },
   "huxtable": {
     "success": [true],
-    "published": ["2026-11-20 12:57:36.256 UTC"],
+    "published": ["2026-12-20 10:33:11.779 UTC"],
     "version": ["6.0.2"],
     "remote_hash": ["ee0503d6db49cc8cf266304ec99c881ea09fe861"]
   },
@@ -620,7 +620,7 @@
   },
   "polars0": {
     "success": [false],
-    "published": ["2026-12-19 12:22:53.161 UTC"],
+    "published": ["2026-12-20 07:02:22.671 UTC"],
     "version": ["1.0.0"],
     "remote_hash": ["8972f0106e87e1f02da005613855fe99628d66db"],
     "r_cmd_check": [
@@ -628,31 +628,31 @@
         "check": "ERROR",
         "config": "linux-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/155773688510"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/156111748931"
       },
       {
         "check": "ERROR",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/155773688536"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/156111748884"
       },
       {
         "check": "ERROR",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/155773688628"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/156111748856"
       },
       {
         "check": "ERROR",
         "config": "macos-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/155773688598"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/156111749101"
       },
       {
         "check": "ERROR",
         "config": "windows-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/155773688570"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50484034092/job/156111749090"
       }
     ]
   },
@@ -976,7 +976,7 @@
   },
   "shinystan": {
     "success": [true],
-    "published": ["2026-11-20 05:05:38.523 UTC"],
+    "published": ["2026-12-20 07:37:47.948 UTC"],
     "version": ["2.7.0"],
     "remote_hash": ["2036992879e7b1a7357340372f943303429da2b8"]
   },
@@ -1021,7 +1021,7 @@
   },
   "string2path": {
     "success": [true],
-    "published": ["2026-12-19 12:20:12.789 UTC"],
+    "published": ["2026-12-20 06:55:25.842 UTC"],
     "version": ["0.3.1"],
     "remote_hash": ["9f56fe2469b30a4dcf58c3a9c9b031bd38e80726"]
   },
