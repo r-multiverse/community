@@ -658,9 +658,9 @@
   },
   "polarsreadstat": {
     "success": [true],
-    "published": ["2026-12-16 20:20:48.615 UTC"],
-    "version": ["0.2.1"],
-    "remote_hash": ["89a26656c02a1ef541c4fea7c29468c98e6c4273"]
+    "published": ["2026-12-20 16:47:22.944 UTC"],
+    "version": ["0.2.2"],
+    "remote_hash": ["e037014c3c1fbc1f6bb500e37e4ae310d0f2608c"]
   },
   "posterior": {
     "success": [true],
@@ -981,10 +981,11 @@
     "remote_hash": ["2036992879e7b1a7357340372f943303429da2b8"]
   },
   "stanli": {
-    "success": [true],
-    "published": ["2026-12-20 04:56:45.607 UTC"],
+    "success": [false],
+    "published": ["2026-12-20 18:40:43.440 UTC"],
     "version": ["0.40.0"],
-    "remote_hash": ["4926a8eae29954db60faecac4f06e3b8bfee89b5"]
+    "remote_hash": ["4926a8eae29954db60faecac4f06e3b8bfee89b5"],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/50664541712"]
   },
   "stantargets": {
     "success": [false],
