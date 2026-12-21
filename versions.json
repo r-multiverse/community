@@ -22,10 +22,10 @@
   },
   {
     "package": "arrow",
-    "version_current": "26.0.1",
-    "hash_current": "9e5d6978e9acf372cc989aaaf94e863fe8582c90",
-    "version_highest": "26.0.1",
-    "hash_highest": "9e5d6978e9acf372cc989aaaf94e863fe8582c90"
+    "version_current": "27.0.0",
+    "hash_current": "90e35ebf8f39f2919a806b393216ba4dc8e1ca5d",
+    "version_highest": "27.0.0",
+    "hash_highest": "90e35ebf8f39f2919a806b393216ba4dc8e1ca5d"
   },
   {
     "package": "ascribe",
