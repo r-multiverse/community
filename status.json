@@ -981,10 +981,11 @@
     "remote_hash": ["2036992879e7b1a7357340372f943303429da2b8"]
   },
   "stanli": {
-    "success": [true],
-    "published": ["2026-12-20 18:57:04.367 UTC"],
+    "success": [false],
+    "published": ["2026-12-21 02:07:55.618 UTC"],
     "version": ["0.41.0"],
-    "remote_hash": ["4ec1b9def5f3411a99c8ddcdcfc0c3eafc2ada9d"]
+    "remote_hash": ["4ec1b9def5f3411a99c8ddcdcfc0c3eafc2ada9d"],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/50712046664"]
   },
   "stantargets": {
     "success": [false],
