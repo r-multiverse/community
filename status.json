@@ -994,9 +994,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2026-12-21 07:59:28.072 UTC"],
-    "version": ["0.43.0"],
-    "remote_hash": ["fc615a986aaaf4ab5657a73fa98b7ec7abd7682b"]
+    "published": ["2026-12-22 00:43:29.713 UTC"],
+    "version": ["0.44.1"],
+    "remote_hash": ["ed2c9195634e32b56baa1c0b92abdbb3d03d203b"]
   },
   "stantargets": {
     "success": [false],
