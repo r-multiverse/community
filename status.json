@@ -283,10 +283,17 @@
   },
   "duckdb": {
     "success": [false],
-    "published": ["2026-12-25 13:06:30.887 UTC"],
+    "published": ["2026-12-25 15:03:49.285 UTC"],
     "version": ["2.0.1"],
     "remote_hash": ["9daa54168089a57fd43633f17ae352c6afa4d599"],
-    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/51789666841"]
+    "r_cmd_check": [
+      {
+        "check": "ERROR",
+        "config": "source",
+        "r": "4.6.2",
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/51789666841/job/160108001255"
+      }
+    ]
   },
   "ecoXCorr": {
     "success": [true],
