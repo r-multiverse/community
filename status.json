@@ -116,10 +116,13 @@
     "remote_hash": ["d80dcd37283ccf4cf42214dc911fc5dc92641065"]
   },
   "bedrockbio": {
-    "success": [true],
-    "published": ["2026-11-25 08:03:19.280 UTC"],
+    "success": [false],
+    "published": ["2026-12-25 11:38:55.211 UTC"],
     "version": ["2.0.0"],
-    "remote_hash": ["5b2e43628012d945a34d0fa725a448d9c476c1e2"]
+    "remote_hash": ["5b2e43628012d945a34d0fa725a448d9c476c1e2"],
+    "dependencies": {
+      "duckdb": []
+    }
   },
   "biorecap": {
     "success": [true],
@@ -279,10 +282,11 @@
     "remote_hash": ["7c66bdbe6352d8339cf977f3a3d40d7c0af9a475"]
   },
   "duckdb": {
-    "success": [true],
-    "published": ["2026-11-25 14:43:41.427 UTC"],
+    "success": [false],
+    "published": ["2026-12-25 13:06:30.887 UTC"],
     "version": ["2.0.1"],
-    "remote_hash": ["9daa54168089a57fd43633f17ae352c6afa4d599"]
+    "remote_hash": ["9daa54168089a57fd43633f17ae352c6afa4d599"],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/51789666841"]
   },
   "ecoXCorr": {
     "success": [true],
