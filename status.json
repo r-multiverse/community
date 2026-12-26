@@ -116,13 +116,10 @@
     "remote_hash": ["d80dcd37283ccf4cf42214dc911fc5dc92641065"]
   },
   "bedrockbio": {
-    "success": [false],
+    "success": [true],
     "published": ["2026-12-25 11:38:55.211 UTC"],
     "version": ["2.0.0"],
-    "remote_hash": ["5b2e43628012d945a34d0fa725a448d9c476c1e2"],
-    "dependencies": {
-      "duckdb": []
-    }
+    "remote_hash": ["5b2e43628012d945a34d0fa725a448d9c476c1e2"]
   },
   "biorecap": {
     "success": [true],
@@ -277,23 +274,15 @@
   },
   "doctest": {
     "success": [true],
-    "published": ["2026-11-26 13:33:19.141 UTC"],
+    "published": ["2026-12-26 11:06:43.197 UTC"],
     "version": ["0.4.1"],
     "remote_hash": ["7c66bdbe6352d8339cf977f3a3d40d7c0af9a475"]
   },
   "duckdb": {
-    "success": [false],
-    "published": ["2026-12-25 15:03:49.285 UTC"],
+    "success": [true],
+    "published": ["2026-12-26 09:19:35.795 UTC"],
     "version": ["2.0.1"],
-    "remote_hash": ["9daa54168089a57fd43633f17ae352c6afa4d599"],
-    "r_cmd_check": [
-      {
-        "check": "ERROR",
-        "config": "source",
-        "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/51789666841/job/160108001255"
-      }
-    ]
+    "remote_hash": ["9daa54168089a57fd43633f17ae352c6afa4d599"]
   },
   "ecoXCorr": {
     "success": [true],
