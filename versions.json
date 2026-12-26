@@ -449,10 +449,10 @@
   },
   {
     "package": "parlayapiR",
-    "version_current": "0.1.8",
-    "hash_current": "bef3cfea66ebe758e8853bff9efac884fd305fe6",
-    "version_highest": "0.1.8",
-    "hash_highest": "bef3cfea66ebe758e8853bff9efac884fd305fe6"
+    "version_current": "0.1.9",
+    "hash_current": "0617d383f404ca46d57fef86f55f7493127fb95b",
+    "version_highest": "0.1.9",
+    "hash_highest": "0617d383f404ca46d57fef86f55f7493127fb95b"
   },
   {
     "package": "permittimelines",

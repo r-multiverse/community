@@ -625,9 +625,9 @@
   },
   "parlayapiR": {
     "success": [true],
-    "published": ["2026-12-04 08:27:56.487 UTC"],
-    "version": ["0.1.8"],
-    "remote_hash": ["bef3cfea66ebe758e8853bff9efac884fd305fe6"]
+    "published": ["2026-12-26 00:23:51.278 UTC"],
+    "version": ["0.1.9"],
+    "remote_hash": ["0617d383f404ca46d57fef86f55f7493127fb95b"]
   },
   "permittimelines": {
     "success": [true],
