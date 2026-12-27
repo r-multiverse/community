@@ -13,7 +13,7 @@
   },
   "ahocorasick": {
     "success": [true],
-    "published": ["2026-11-27 14:39:56.334 UTC"],
+    "published": ["2026-12-27 10:07:32.161 UTC"],
     "version": ["0.3.0"],
     "remote_hash": ["5fa58f6ff19959a3c9421f02cedecec7ce0bb78a"]
   },
@@ -280,7 +280,7 @@
   },
   "duckdb": {
     "success": [true],
-    "published": ["2026-12-26 09:19:35.795 UTC"],
+    "published": ["2026-12-27 08:39:21.960 UTC"],
     "version": ["2.0.1"],
     "remote_hash": ["9daa54168089a57fd43633f17ae352c6afa4d599"]
   },
