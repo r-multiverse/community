@@ -78,7 +78,7 @@
   },
   "audio.whisper": {
     "success": [false],
-    "published": ["2026-11-03 13:36:38.223 UTC"],
+    "published": ["2026-12-28 02:58:28.667 UTC"],
     "version": ["0.5.0"],
     "remote_hash": ["03904914c7dd3b35b15719a6b4901635dedcdbb9"],
     "r_cmd_check": [
@@ -101,7 +101,8 @@
         "url": "https://github.com/r-universe/r-multiverse/actions/runs/41643288346/job/125944106121"
       }
     ],
-    "remotes": ["bnosac/audio.vadwebrtc"]
+    "remotes": ["bnosac/audio.vadwebrtc"],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/52213294992"]
   },
   "autometric": {
     "success": [true],
@@ -583,10 +584,11 @@
     "remote_hash": ["0b6af6eb06221df195c2735dedf83052360a1bc9"]
   },
   "mutagen": {
-    "success": [true],
-    "published": ["2026-11-03 11:37:32.233 UTC"],
+    "success": [false],
+    "published": ["2026-12-28 02:52:52.342 UTC"],
     "version": ["0.5.0"],
-    "remote_hash": ["92ab4ab2561dbc094dc2eea27550686b53430fe2"]
+    "remote_hash": ["92ab4ab2561dbc094dc2eea27550686b53430fe2"],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/52212654625"]
   },
   "mypaintr": {
     "success": [true],
@@ -1090,13 +1092,13 @@
   },
   "tidytab": {
     "success": [true],
-    "published": ["2026-11-03 11:41:27.723 UTC"],
+    "published": ["2026-12-28 02:44:18.309 UTC"],
     "version": ["0.3.0"],
     "remote_hash": ["4743e1a82216a77785a5f80328792059dbde3fd4"]
   },
   "tidytensor": {
     "success": [false],
-    "published": ["2026-11-03 11:44:47.859 UTC"],
+    "published": ["2026-12-28 03:01:09.384 UTC"],
     "version": ["1.0.0"],
     "remote_hash": ["14f5b87d2dfae20eb35cfd974adf660a4fd89980"],
     "r_cmd_check": [
@@ -1124,7 +1126,8 @@
         "r": "4.6.2",
         "url": "https://github.com/r-universe/r-multiverse/actions/runs/41619545553/job/125863052635"
       }
-    ]
+    ],
+    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/52213615876"]
   },
   "tidyterra": {
     "success": [true],
