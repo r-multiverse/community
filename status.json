@@ -682,7 +682,7 @@
   },
   "posteriordb": {
     "success": [false],
-    "published": ["2026-12-28 11:37:43.877 UTC"],
+    "published": ["2026-12-28 12:43:05.059 UTC"],
     "version": ["0.3.6"],
     "remote_hash": ["773fb7cd7447313dc691fd322423a87cb74cd9b7"],
     "r_cmd_check": [
@@ -690,16 +690,15 @@
         "check": "ERROR",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46139804763/job/140963950846"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52286902905/job/161702645041"
       },
       {
         "check": "ERROR",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/46139804763/job/140963950835"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52286902905/job/161702645174"
       }
-    ],
-    "synchronization": ["https://github.com/r-universe/r-multiverse/actions/runs/52286902905"]
+    ]
   },
   "prism2R": {
     "success": [false],
@@ -735,7 +734,7 @@
   },
   "projpred": {
     "success": [true],
-    "published": ["2026-12-14 20:42:00.529 UTC"],
+    "published": ["2026-12-28 14:39:32.611 UTC"],
     "version": ["3.1.0"],
     "remote_hash": ["b28af7c296233d99946571a54e80fa72ccf00854"]
   },
@@ -995,9 +994,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2026-12-27 03:04:53.930 UTC"],
-    "version": ["0.45.0"],
-    "remote_hash": ["78c9accd6877b2ee2822389ac0da8bda5f4c5a29"]
+    "published": ["2026-12-28 19:16:49.224 UTC"],
+    "version": ["0.46.0"],
+    "remote_hash": ["2cd93bb294e06d09aff8259fb54f83c3d8d8bd03"]
   },
   "stantargets": {
     "success": [false],
