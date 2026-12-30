@@ -7,7 +7,7 @@
   },
   "adbcflightsql": {
     "success": [true],
-    "published": ["2026-11-30 01:10:01.338 UTC"],
+    "published": ["2026-12-30 09:24:01.239 UTC"],
     "version": ["0.25.0"],
     "remote_hash": ["1f9f5540dbcb695c540dfcdafeea421c7d94adb1"]
   },
@@ -847,7 +847,7 @@
   },
   "Rvision": {
     "success": [false],
-    "published": ["2026-12-29 08:51:05.536 UTC"],
+    "published": ["2026-12-30 08:17:10.085 UTC"],
     "version": ["0.8.0"],
     "remote_hash": ["972627f8aac8a0eb95f8b166e316cb9b0ee5930c"],
     "r_cmd_check": [
@@ -855,7 +855,7 @@
         "check": "ERROR",
         "config": "source",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52484605043/job/162367536680"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52484605043/job/163128736902"
       }
     ]
   },
