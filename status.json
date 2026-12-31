@@ -670,9 +670,9 @@
   },
   "polarsreadstat": {
     "success": [true],
-    "published": ["2026-12-23 13:42:02.098 UTC"],
-    "version": ["0.2.2"],
-    "remote_hash": ["e037014c3c1fbc1f6bb500e37e4ae310d0f2608c"]
+    "published": ["2026-12-31 19:08:40.746 UTC"],
+    "version": ["0.3.0"],
+    "remote_hash": ["846ceced3b48dc8b28181a08f6e88f0e858c85fa"]
   },
   "posterior": {
     "success": [true],
