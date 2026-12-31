@@ -224,7 +224,7 @@
   },
   "crew.aws.batch": {
     "success": [true],
-    "published": ["2026-12-01 21:01:45.969 UTC"],
+    "published": ["2026-12-31 11:24:17.321 UTC"],
     "version": ["0.1.0"],
     "remote_hash": ["a25665729eb1d63b2f77049de78e3754ffd4c062"]
   },
@@ -847,7 +847,7 @@
   },
   "Rvision": {
     "success": [false],
-    "published": ["2026-12-30 08:17:10.085 UTC"],
+    "published": ["2026-12-31 08:19:48.252 UTC"],
     "version": ["0.8.0"],
     "remote_hash": ["972627f8aac8a0eb95f8b166e316cb9b0ee5930c"],
     "r_cmd_check": [
@@ -855,7 +855,7 @@
         "check": "ERROR",
         "config": "source",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52484605043/job/163128736902"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52484605043/job/163869575093"
       }
     ]
   },
