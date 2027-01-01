@@ -516,7 +516,7 @@
   },
   "later": {
     "success": [true],
-    "published": ["2026-12-16 17:53:33.480 UTC"],
+    "published": ["2027-01-01 10:42:02.746 UTC"],
     "version": ["1.4.8"],
     "remote_hash": ["938684dd177de7b42d4c7e74852fe1e0afb91c8b"]
   },
@@ -794,7 +794,7 @@
   },
   "rJavaEnv": {
     "success": [false],
-    "published": ["2026-12-19 11:27:01.061 UTC"],
+    "published": ["2027-01-01 10:52:39.841 UTC"],
     "version": ["0.4.0"],
     "remote_hash": ["c2c19b1138605e70e7f2bb007b3e0c01897ef466"],
     "r_cmd_check": [
@@ -802,7 +802,7 @@
         "check": "ERROR",
         "config": "windows-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/50481091140/job/155764155253"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/53127430255/job/164517312796"
       }
     ]
   },
@@ -853,7 +853,7 @@
   },
   "Rvision": {
     "success": [false],
-    "published": ["2026-12-31 08:19:48.252 UTC"],
+    "published": ["2027-01-01 08:45:09.601 UTC"],
     "version": ["0.8.0"],
     "remote_hash": ["972627f8aac8a0eb95f8b166e316cb9b0ee5930c"],
     "r_cmd_check": [
@@ -861,7 +861,7 @@
         "check": "ERROR",
         "config": "source",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52484605043/job/163869575093"
+        "url": "https://github.com/r-universe/r-multiverse/actions/runs/52484605043/job/164475923979"
       }
     ]
   },
@@ -1000,9 +1000,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2026-12-31 23:49:27.903 UTC"],
-    "version": ["0.48.0"],
-    "remote_hash": ["85c946ecb16a70cc118d447ec298cb946f5bc017"]
+    "published": ["2027-01-01 04:52:54.187 UTC"],
+    "version": ["0.48.1"],
+    "remote_hash": ["266770ce603dc9b7c2a9e463aa6366d65c89f0ec"]
   },
   "stantargets": {
     "success": [false],

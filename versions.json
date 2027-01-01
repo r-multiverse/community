@@ -687,10 +687,10 @@
   },
   {
     "package": "stanli",
-    "version_current": "0.48.0",
-    "hash_current": "85c946ecb16a70cc118d447ec298cb946f5bc017",
-    "version_highest": "0.48.0",
-    "hash_highest": "85c946ecb16a70cc118d447ec298cb946f5bc017"
+    "version_current": "0.48.1",
+    "hash_current": "266770ce603dc9b7c2a9e463aa6366d65c89f0ec",
+    "version_highest": "0.48.1",
+    "hash_highest": "266770ce603dc9b7c2a9e463aa6366d65c89f0ec"
   },
   {
     "package": "stantargets",
