@@ -150,6 +150,11 @@
     "branch": "*release"
   },
   {
+    "package": "ferry",
+    "url": "https://github.com/Yousa-Mirage/ferry",
+    "branch": "*release"
+  },
+  {
     "package": "geoarrow",
     "url": "https://github.com/geoarrow/geoarrow-r",
     "branch": "*release"
