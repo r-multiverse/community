@@ -296,6 +296,12 @@
     "version": ["0.1.3"],
     "remote_hash": ["6d64099f87c0f238c9630b57003559f01e9a0e79"]
   },
+  "ferry": {
+    "success": [true],
+    "published": ["2027-01-01 01:31:32.398 UTC"],
+    "version": ["0.1.1"],
+    "remote_hash": ["5a336fb7e4bdfce9d55dcb67c966cf71fd7223ab"]
+  },
   "geoarrow": {
     "success": [false],
     "published": ["2026-12-16 20:04:52.246 UTC"],
@@ -994,9 +1000,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2026-12-30 11:48:45.911 UTC"],
-    "version": ["0.47.0"],
-    "remote_hash": ["b6744f85ca44177b856b54c22cfdb009a095aafe"]
+    "published": ["2026-12-31 23:49:27.903 UTC"],
+    "version": ["0.48.0"],
+    "remote_hash": ["85c946ecb16a70cc118d447ec298cb946f5bc017"]
   },
   "stantargets": {
     "success": [false],

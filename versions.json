@@ -203,6 +203,13 @@
     "hash_highest": "6d64099f87c0f238c9630b57003559f01e9a0e79"
   },
   {
+    "package": "ferry",
+    "version_current": "0.1.1",
+    "hash_current": "5a336fb7e4bdfce9d55dcb67c966cf71fd7223ab",
+    "version_highest": "0.1.1",
+    "hash_highest": "5a336fb7e4bdfce9d55dcb67c966cf71fd7223ab"
+  },
+  {
     "package": "geoarrow",
     "version_current": "0.4.3",
     "hash_current": "9c305a06f6bd68f6f0d3565cb8971bcedb04a579",
@@ -680,10 +687,10 @@
   },
   {
     "package": "stanli",
-    "version_current": "0.47.0",
-    "hash_current": "b6744f85ca44177b856b54c22cfdb009a095aafe",
-    "version_highest": "0.47.0",
-    "hash_highest": "b6744f85ca44177b856b54c22cfdb009a095aafe"
+    "version_current": "0.48.0",
+    "hash_current": "85c946ecb16a70cc118d447ec298cb946f5bc017",
+    "version_highest": "0.48.0",
+    "hash_highest": "85c946ecb16a70cc118d447ec298cb946f5bc017"
   },
   {
     "package": "stantargets",
