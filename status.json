@@ -105,7 +105,7 @@
   },
   "autometric": {
     "success": [true],
-    "published": ["2026-12-03 01:41:41.414 UTC"],
+    "published": ["2027-01-02 09:55:46.894 UTC"],
     "version": ["0.1.2"],
     "remote_hash": ["36e98ae76feb34de0783d6505f7f2a17e972fe23"]
   },
@@ -218,7 +218,7 @@
   },
   "crew": {
     "success": [true],
-    "published": ["2026-12-03 04:39:30.724 UTC"],
+    "published": ["2027-01-02 12:28:17.766 UTC"],
     "version": ["1.3.3"],
     "remote_hash": ["f44dc5f5364ca498d2329c82984f92e8cfdfe625"]
   },
@@ -286,7 +286,7 @@
   },
   "ecoXCorr": {
     "success": [true],
-    "published": ["2026-12-28 09:38:55.375 UTC"],
+    "published": ["2027-01-02 13:36:10.552 UTC"],
     "version": ["0.2.2"],
     "remote_hash": ["0936697d8620330696c4e99310e4018be970f244"]
   },
@@ -492,7 +492,7 @@
   },
   "InsectLabelR": {
     "success": [true],
-    "published": ["2026-12-28 09:32:00.082 UTC"],
+    "published": ["2027-01-02 13:34:58.369 UTC"],
     "version": ["1.0.4"],
     "remote_hash": ["86f66bbb8401e2ed7c7bd8be562cbfc369e35ec0"]
   },
@@ -572,7 +572,7 @@
   },
   "mirai": {
     "success": [true],
-    "published": ["2026-12-03 04:30:05.111 UTC"],
+    "published": ["2027-01-02 12:17:08.721 UTC"],
     "version": ["2.7.4"],
     "remote_hash": ["26103e04185c5456c3298001580bea09093412c6"]
   },
@@ -776,7 +776,7 @@
   },
   "retroglyph": {
     "success": [true],
-    "published": ["2026-12-03 23:44:39.546 UTC"],
+    "published": ["2027-01-02 13:14:15.131 UTC"],
     "version": ["0.0.12"],
     "remote_hash": ["1cca3609e36c6a02928ca0ab69ad941c6fd1e388"]
   },
