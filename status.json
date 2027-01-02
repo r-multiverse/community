@@ -1000,9 +1000,9 @@
   },
   "stanli": {
     "success": [true],
-    "published": ["2027-01-01 04:52:54.187 UTC"],
-    "version": ["0.48.1"],
-    "remote_hash": ["266770ce603dc9b7c2a9e463aa6366d65c89f0ec"]
+    "published": ["2027-01-01 23:54:42.408 UTC"],
+    "version": ["0.49.0"],
+    "remote_hash": ["cf420497b46da42c76fee503df808eb0c5b1a806"]
   },
   "stantargets": {
     "success": [false],
